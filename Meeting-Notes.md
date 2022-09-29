@@ -2,19 +2,19 @@
 
 ## October 27, 2022
 
-### Agenda
+Agenda
 - We'll hear from Yifan Cheng on Arctic hydrology parameter optimization
 
 ## September 29, 2022
 
-### Agenda
+Agenda
 - Land surface modeling summit report back
 - CLM5 PPE status update (OAAT/LHC)
 - Oct 27th meeting topic
 - CESM coupled PPE update
   - Claire Zarakas and Abby Swann
 
-### Notes
+Notes
 - Land surface modeling summit
   - Sept 12-15th, Oxford, UK
   - presentations available [online](https://hydro-jules.org/lsms2022-resources)
