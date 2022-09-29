@@ -23,7 +23,7 @@
   - What data to save?
     - restarts?
     - spinups?
-  - Data size per simulation
+  - Data size per simulation stage
     - PPEn11_transient_AD (44G)
     - PPEn11_transient_SASU (64G)
     - PPEn11_transient_postSASU (58G)
