@@ -1,5 +1,10 @@
 # CLM5 PPE meeting notes
 
+## October 27, 2022
+
+### Agenda
+- We'll hear from Yifan Cheng on Arctic hydrology parameter optimization
+
 ## September 29, 2022
 
 ### Agenda
