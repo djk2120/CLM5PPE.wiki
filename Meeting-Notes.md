@@ -28,4 +28,6 @@
     - PPEn11_transient_SASU (64G)
     - PPEn11_transient_postSASU (58G)
     - PPEn11_transient (2.4T)
+- CESM coupled PPE update
+  - Claire Zarakas (czarakas@uw.edu)
 
