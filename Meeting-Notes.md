@@ -24,12 +24,8 @@
     - restarts?
     - spinups?
   - Data size per simulation
-    - PPEn11_transient_AD
-      - 44G
-    - PPEn11_transient_SASU
-      - 64G
-    - PPEn11_transient_postSASU
-      - 58G
-    - PPEn11_transient
-      - 2.4T
+    - PPEn11_transient_AD (44G)
+    - PPEn11_transient_SASU (64G)
+    - PPEn11_transient_postSASU (58G)
+    - PPEn11_transient (2.4T)
 
