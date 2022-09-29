@@ -5,6 +5,7 @@
 ### Agenda
 - Land surface modeling summit report back
 - CLM5 PPE status update (OAAT/LHC)
+- Oct 27th meeting topic
 - CESM coupled PPE update
   - Claire Zarakas and Abby Swann
 
