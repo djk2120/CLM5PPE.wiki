@@ -3,7 +3,31 @@
 ## October 27, 2022
 
 Agenda
-- We'll hear from Yifan Cheng on Arctic hydrology parameter optimization
+- Yifan Cheng presents on Arctic hydrology parameter optimization
+  - yifanc@ucar.edu
+  - paper still in review, will update when there's a doi
+
+Notes
+- Funded via NSF Navigating the New Arctic Project
+  - in collaboration with indigenous communities
+  - trying to move CESM towards more actionable science
+- Developed an optimization workflow for CTSM
+  - utilizing ASMO
+  - medlynintercept
+    - high values yield cold/misty summer in Alaska
+    - constrained to [1,2e4] instead of [1,2e5]
+  - improved general flow simulation in 13 of 15 basins
+    - better high-flow (flood) predictions
+    - degraded low-flow predictions
+  - snow performance is similar
+    - met forcing more important than params
+- Regional Arctic Systems Model
+  - running the optimized parameter set with coupled CTSM-WRF (mizuRoute)
+  - manual WRF namelist perturbations
+  - comprehensive terrestrial hydrology and hydrometeorology assessment
+  - streamflow not degraded, actually improved in >half the basins
+  - importantly, utilized a previous WRF simulation for downscaling
+    - minimized the shock of offline-> coupled
 
 ## September 29, 2022
 
