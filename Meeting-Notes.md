@@ -1,5 +1,18 @@
 # CLM5 PPE meeting notes
 
+## February 16, 2023
+
+Agenda
+- (Re)Introduction to this group and the purpose of these meetings
+- LMWG recordings are [online](https://www.cesm.ucar.edu/events/working-groups/2023/land)
+- Land DA Town Hall on [Machine Learning for Land Data Assimilation](https://land-da-community.github.io/events/) on Feb 22
+- Brief simulation/analysis update
+  - OAAT paper in prep
+  - LHC analysis underway
+- Linnia Hawkins presents on LAI calibration approaches for the LHC ensemble
+
+Notes
+
 ## October 27, 2022
 
 Agenda
