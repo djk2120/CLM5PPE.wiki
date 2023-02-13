@@ -9,7 +9,7 @@ Agenda
 - Brief simulation/analysis update
   - OAAT paper in prep
   - LHC analysis underway
-- Linnia Hawkins presents on LAI calibration approaches for the LHC ensemble
+- Linnia Hawkins presents on LAI calibration approaches for the LHC ensemble.
 
 Notes
 
