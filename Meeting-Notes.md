@@ -12,6 +12,7 @@ Agenda
   - OAAT (one-at-a-time) paper in prep
   - LHC (latin hypercube) analysis underway
 - Linnia Hawkins presents on LAI calibration approaches for the LHC ensemble. Slides are available [here](https://docs.google.com/presentation/d/1hukAOoDmyvLI4IR8764Mx2HLtRLjYgmf/edit?usp=sharing&ouid=109611552003549794346&rtpof=true&sd=true).
+  - lh3194@columbia.edu
 
 Notes
 - Establish an ML-methodology for LAI calibration
