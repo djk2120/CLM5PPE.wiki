@@ -9,11 +9,33 @@ Agenda
 - LMWG recordings are [online](https://www.cesm.ucar.edu/events/working-groups/2023/land)
 - Land DA Town Hall on [Machine Learning for Land Data Assimilation](https://land-da-community.github.io/events/) on Feb 22
 - Brief simulation/analysis update
-  - OAAT paper in prep
-  - LHC analysis underway
+  - OAAT (one-at-a-time) paper in prep
+  - LHC (latin hypercube) analysis underway
 - Linnia Hawkins presents on LAI calibration approaches for the LHC ensemble.
 
 Notes
+- Establish an ML-methodology for LAI calibration
+- Hope to improve fluxes through vegetation structure
+- ML-based emulators to interpolate beyond PPE simulations
+- Thinking about what metrics to use (e.g., global mean, multiple objectives)
+  - How to incorporate spatial variability 
+- GP emulators have training considerations (e.g., covariance structure, hyperparameter tuning), but you also get measure of uncertainty
+- Choosing metrics and tools for hyperparameter tuning
+  - How sensitive is emulator response to hyperparameters?
+  - Using covariance structure in hyperparameter to sample PFT-dependent parameters
+- ILAMB has a new scoring methodology that tries to keep weighting away from the tropics
+- Accounting for structural limitations
+- Combining different metrics for multi-objective calibration
+  - Equifinality challenges
+- How to define uncertainty in observations?
+  - Use obs uncertainty to weigh targets
+- Stability of MCMC sampler chain is something to look at
+- Pareto sampling for multi-objective optimization
+- How to define parameter ranges or re-define based on optimization results
+  - Coordination among traits in plants, can we use that to define covariance
+- Biases in atmospheric forcing data
+  - Use precip and temp as predictors in emulation
+- This workflow has a lot of variation and possibility!
 
 ## October 27, 2022
 
