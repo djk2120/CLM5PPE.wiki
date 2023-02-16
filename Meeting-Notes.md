@@ -4,6 +4,8 @@
 
 Agenda
 - (Re)Introduction to this group and the purpose of these meetings
+  - Share updates on this project 
+  - Hear from others on PPE-related projects
 - LMWG recordings are [online](https://www.cesm.ucar.edu/events/working-groups/2023/land)
 - Land DA Town Hall on [Machine Learning for Land Data Assimilation](https://land-da-community.github.io/events/) on Feb 22
 - Brief simulation/analysis update
