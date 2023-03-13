@@ -4,8 +4,8 @@
 
 Agenda
 - Short status update on the various CLM-PPE projects
-  - one-at-a-time paper officially `in  prep'
-- Exploring parametric dependance of climate feedbacks using a Perturbed Parameter Ensemble (PPE)
+  - one-at-a-time paper officially 'in  prep'
+- Exploring parametric dependence of climate feedbacks using a Perturbed Parameter Ensemble (PPE)
   - Saloua Peatier from CERFACS
   - Results from an atmospheric PPE, examining equilibrium climate sensitivity (ECS)
 
