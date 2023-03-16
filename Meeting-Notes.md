@@ -17,12 +17,12 @@ Agenda
   - Results from an atmospheric PPE, examining equilibrium climate sensitivity (ECS)
 
 NOTES
+
 Exploring the influence of parameters on equilibrium climate sensitivity in the CNRM-CM5-1 model. 
 
 Experimental Design: 
  - Examine parameters related to cloud micropohysics, convection, and cloud radiation 
    (ice cloud microphysics were most influential)
-
  - LHC sampling - 30 parameters - 102 ensemble members 
  - 2 experiments (control and future) - 3 year simulations
 
@@ -31,26 +31,19 @@ Performance metrics:
      - Used CFMIP as uncertainty range. 
  - Used EOF analysis to reduce spatial dimensionality and reconstruct RMSE
  - Climate feedback parameter 
-
-CNRM-CM6-1 LHC ensemble spread in climate feedback parameter was larger than multimodal ensemble (CFMIP), but ECS was shifted higher. 
+ - CNRM-CM6-1 LHC ensemble spread in climate feedback parameter was larger than multimodal ensemble (CFMIP), but ECS was shifted higher. 
 
 Emulation & Calibration:
  - Multi-linear regression used as emulator to predict error and climate feedback parameter.
-
  - Used emulator and gradient reduction optimization to identify “candidate” parameterizations of the model
    - Minimize the Total Error metric, for evenly spaced values of the climate feedback parameter.
  - Generated ~15 “candidate” parameterizations 
-
  - Ran the atmospheric model with “candidate” parameterizations
 
 Results: 
-
  - Most candidate parameterizations were within the error range for error but had a wide spread in the climate feedback parameter lambda.
-
  - None of the parameter sets in the Latin-hypercube ensemble, or the calibrated candidates, were able to beat the default hand tunded model. 
-
  - Most “candidates” improved temperature but did not improve precipitation. 
-
  - Candidates with high ECS were often way out of top of atmosphere energy balance. 
 
 Takeaways: 
