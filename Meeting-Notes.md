@@ -6,9 +6,9 @@ Agenda
 - Short status update on the various CLM-PPE projects
   - one-at-a-time paper officially 'in  prep'
     - can share figures, or can wait and share full draft
-    - will be seeking input on diagnostics suite
+    - will be seeking input on diagnostics suite to put online
   - conversation started with CISL re: interactive visualization hosting
-  - two follow-on experiments in the pipeline to put online
+  - two follow-on experiments in the pipeline
     - extending current LHC to 2100
     - running default params for 80-member DART ensemble (Raeder et al. 2021)
   - proposing a parameter estimation cross-working group session for CESM workshop
