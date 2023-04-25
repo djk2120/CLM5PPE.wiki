@@ -1,5 +1,12 @@
 # CLM5 PPE meeting notes
 
+## May 11, 2023
+Announcements
+- CESM Workshop and Parameter Estimation cross-working group session
+  - [Information here](https://www.cesm.ucar.edu/events/workshops/cesm)
+- Analysis of PPEs in Atmospheric Research (APPEAR) Virtual Seminar Series
+  - [Registration link for May 18 seminar](https://www.eventbrite.co.uk/e/analysis-of-ppes-in-atmospheric-research-appear-virtual-seminar-series-tickets-616938328147)
+
 ## March 16, 2023
 
 Agenda
