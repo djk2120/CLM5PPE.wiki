@@ -7,6 +7,15 @@ Announcements
 - Analysis of PPEs in Atmospheric Research (APPEAR) Virtual Seminar Series
   - [Registration link for May 18 seminar](https://www.eventbrite.co.uk/e/analysis-of-ppes-in-atmospheric-research-appear-virtual-seminar-series-tickets-616938328147)
 
+Agenda
+- discuss the CLM5 OAAT paper
+- preview the OAAT diagnostics page
+  - [https://webext.cgd.ucar.edu/I2000/PPEn11_OAAT/](https://webext.cgd.ucar.edu/I2000/PPEn11_OAAT/)
+  - interested in feedback!
+- discuss next steps for CLM5-PPE
+  - software and datasets
+  - follow-on experiments
+
 ## March 16, 2023
 
 Agenda
