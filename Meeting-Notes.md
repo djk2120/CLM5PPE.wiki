@@ -10,7 +10,7 @@ Announcements
 - Katie and Daniel received funding from NCAR to work on PPE this summer
 - Volunteers/suggestions for June 8 CLM PPE meeting?
   - Guoqiang can't make June 8 but would be interested in presenting at a later date
-- Ben: interest in CMIP activity regarding PPEs?
+- Ben: interest in CMIP activity regarding PPEs? Email Ben for more info / to get involved
 
 Agenda
 - discuss the CLM5 OAAT paper
