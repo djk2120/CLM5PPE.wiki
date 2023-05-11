@@ -6,6 +6,10 @@ Announcements
   - [Information here](https://www.cesm.ucar.edu/events/workshops/cesm)
 - Analysis of PPEs in Atmospheric Research (APPEAR) Virtual Seminar Series
   - [Registration link for May 18 seminar](https://www.eventbrite.co.uk/e/analysis-of-ppes-in-atmospheric-research-appear-virtual-seminar-series-tickets-616938328147)
+- Linnia ran a new mini-ensemble - nice work!
+- Katie and Daniel received funding from NCAR to work on PPE this summer
+- Volunteers/suggestions for June 8 CLM PPE meeting?
+- Ben: interest in CMIP activity regarding PPEs?
 
 Agenda
 - discuss the CLM5 OAAT paper
