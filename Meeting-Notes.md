@@ -20,6 +20,7 @@ Agenda
      - list by parameter?
      - links to parameter spreadsheet and CLM variable names
   - should follow-up with CISL on cloud deployment
+  - also some potential for UCSB data science students to contribute here
 - discuss next steps for CLM5-PPE
   - software and datasets
   - follow-on experiments
