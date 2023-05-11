@@ -14,6 +14,7 @@ Announcements
 
 Agenda
 - discuss the CLM5 OAAT paper
+  - figures are coming along really well
 - preview the OAAT diagnostics page
   - [https://webext.cgd.ucar.edu/I2000/PPEn11_OAAT/](https://webext.cgd.ucar.edu/I2000/PPEn11_OAAT/)
   - interested in feedback!
@@ -24,7 +25,8 @@ Agenda
 - discuss next steps for CLM5-PPE
   - software and datasets
   - follow-on experiments
-
+     - SSP extensions: 2 scenarios?
+     - DART CARM reanalysis product
 ## March 16, 2023
 
 Agenda
