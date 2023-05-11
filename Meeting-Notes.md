@@ -17,6 +17,7 @@ Agenda
 - preview the OAAT diagnostics page
   - [https://webext.cgd.ucar.edu/I2000/PPEn11_OAAT/](https://webext.cgd.ucar.edu/I2000/PPEn11_OAAT/)
   - interested in feedback!
+     - list by parameter?
 - discuss next steps for CLM5-PPE
   - software and datasets
   - follow-on experiments
