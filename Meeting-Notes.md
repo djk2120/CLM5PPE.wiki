@@ -25,6 +25,7 @@ Agenda
 - discuss next steps for CLM5-PPE
   - software and datasets
      - tutorial once we have a calibration example?
+     - storing parameter information in parameter files (e.g., ranges)
   - follow-on experiments
      - SSP extensions: 2 scenarios?
      - DART CAM reanalysis product
