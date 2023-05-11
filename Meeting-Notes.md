@@ -24,9 +24,10 @@ Agenda
   - also some potential for UCSB data science students to contribute here
 - discuss next steps for CLM5-PPE
   - software and datasets
+     - tutorial once we have a calibration example?
   - follow-on experiments
      - SSP extensions: 2 scenarios?
-     - DART CARM reanalysis product
+     - DART CAM reanalysis product
      - analyzing CLM PPE SP simulations
 ## March 16, 2023
 
