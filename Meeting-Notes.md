@@ -27,6 +27,7 @@ Agenda
   - follow-on experiments
      - SSP extensions: 2 scenarios?
      - DART CARM reanalysis product
+     - analyzing CLM PPE SP simulations
 ## March 16, 2023
 
 Agenda
