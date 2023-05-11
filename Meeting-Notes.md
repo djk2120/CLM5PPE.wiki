@@ -18,6 +18,7 @@ Agenda
   - [https://webext.cgd.ucar.edu/I2000/PPEn11_OAAT/](https://webext.cgd.ucar.edu/I2000/PPEn11_OAAT/)
   - interested in feedback!
      - list by parameter?
+     - links to parameter spreadsheet and CLM variable names
 - discuss next steps for CLM5-PPE
   - software and datasets
   - follow-on experiments
