@@ -1,5 +1,14 @@
 # CLM5 PPE meeting notes
 
+## July 6, 2023
+Announcements
+- CESM Workshop and Parameter Estimation cross-working group session was a success!
+  - Presentation slides are [here](https://www.cesm.ucar.edu/events/162/agenda)
+  - Follow-up "working group" in development - look for an email survey soon
+
+Agenda
+- Guoqiang Tang (NCAR) presents
+
 ## May 11, 2023
 Announcements
 - CESM Workshop and Parameter Estimation cross-working group session
