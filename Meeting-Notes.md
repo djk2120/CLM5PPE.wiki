@@ -5,6 +5,7 @@ Announcements
 - CESM Workshop and Parameter Estimation cross-working group session was a success!
   - Presentation slides are [here](https://www.cesm.ucar.edu/events/162/agenda)
   - Follow-up parameter estimation working group in development - look out for an email survey
+- [PPE session at AGU](https://agu.confex.com/agu/fm23/prelim.cgi/Session/192067): abstract deadline is Aug 2
 
 Agenda
 - Guoqiang Tang (NCAR) presents "Improving the hydrological performance of CTSM through parameter optimization and large-sample watershed modeling”
