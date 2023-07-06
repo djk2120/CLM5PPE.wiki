@@ -4,11 +4,25 @@
 Announcements
 - CESM Workshop and Parameter Estimation cross-working group session was a success!
   - Presentation slides are [here](https://www.cesm.ucar.edu/events/162/agenda)
-  - Follow-up parameter estimation working group in development - look out for an email survey
+  - Follow-up parameter estimation interest group in development - look out for an email survey
 - [PPE session at AGU](https://agu.confex.com/agu/fm23/prelim.cgi/Session/192067): abstract deadline is Aug 2
 
 Agenda
 - Guoqiang Tang (NCAR) presents "Improving the hydrological performance of CTSM through parameter optimization and large-sample watershed modeling”
+
+NOTES
+- Hydrology calibration toolboxes (e.g., OSTRICH) have been implemented for CTSM
+- Multiple optimization algorithms can be implemented (e.g., DDS, MO-SMO)
+- CAMELS dataset used as calibration target (expanding to CARAVAN).
+- Configuration for NCAR HPC system has required infrastructure development. 
+
+ MO-ASMO example:
+ - initially need 15-20X parameters simulations, 
+ - trains a surrogate (random forest)
+ - finds new parameter sets (pareto front, NSGA-II multiobjective optimization)
+ - Runs the forward model with sample
+ - repeat until criteria is met (14 iterations used in example)
+
 
 ## May 11, 2023
 Announcements
