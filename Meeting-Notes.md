@@ -9,6 +9,7 @@ Announcements
 
 Agenda
 - Guoqiang Tang (NCAR) presents "Improving the hydrological performance of CTSM through parameter optimization and large-sample watershed modeling”
+- [Slides here](https://drive.google.com/file/d/1dKoSfGA4mbBWm6NXt0tzgpwJQxbymPG1/view?usp=sharing)
 
 NOTES
 - Hydrology calibration toolboxes (e.g., OSTRICH) have been implemented for CTSM
