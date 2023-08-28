@@ -2,6 +2,7 @@
 
 ## August 31, 2023
 Announcements
+- Introduce NCAR visitor Hossein Kaviani (UVA)
 - Daniel: SSP extension runs
 
 Agenda
