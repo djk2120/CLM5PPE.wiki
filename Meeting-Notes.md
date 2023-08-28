@@ -1,5 +1,13 @@
 # CLM5 PPE meeting notes
 
+## August 31, 2023
+Announcements
+- Daniel: SSP extension runs
+
+Agenda
+- Linnia: Updates on LAI calibration
+
+
 ## July 6, 2023
 Announcements
 - CESM Workshop and Parameter Estimation cross-working group session was a success!
