@@ -15,19 +15,38 @@ Link to PFT parameter sheet: https://docs.google.com/spreadsheets/d/1ZIM5ZT6DLdW
 Notes
 - Will/Rosie: there is a FUN parameter name switch, we can test out how that impacts simulations with the sparse grid. It is baked into all the PPE simulations.
 - Daniel: OAAT manuscript updates
-  - CTSM/CLM naming convention for publications, a bit open ended at this point. How to track the literature?
+  - CTSM/CLM naming convention for publications, a bit open ended at this point. How to best track the literature / be consistent?
   - Data available on request
   - Hosting the CLM PPE output on TSS campaign (~3 TB), plan to create a DOI/link e.g., through Climate Data Gateway; backup smaller dataset ready for OAAT publication and analysis.
   - Comments welcome on the OAAT manuscript, email Daniel.
 - Daniel: SSP3-7 extensions update
   - Runs to 2100 are complete
   - Huge spread in land carbon sink
-  - Compare to CESM LE, TRENDY, ISIMIP, CMIP
+  - We will compare to CESM LE, TRENDY, ISIMIP, CMIP
   - Rosie: Color-code the lines in the spread plot with dominant mode of variability in carbon loss?
   - Will/Charlie: ILAMB scores to weight likelihood of various parameter sets
   - Andy: Behavioral vs. non-behavioral outcomes, matching physically realistic metrics
-  - Sanjiv: What is the largest hammer in the system? Should we have a poll to guess? leafcn, slatop, jmax
-- Linnia: LAI calibration
+  - Sanjiv: What is the largest hammer in the system? Should we have a poll to guess? Likely leafcn, slatop, jmax (continent on the LAI-selected parameters which is a subset of all CLM parameters)
+- Linnia: LAI calibration [slides]
+  - Background on LHC ensemble
+  - Lessons learned: compound cost functions are hard to emulate, design emulation for physical relationships, use ensemble of emulators
+  - Calibrating PFT-specific parameters independently without running a huge number of simulations
+  - Universal vs. PFT-varying parameters
+  - Need help defining relationships for these parameters
+  - Gaussian process emulators for each PFT, PFT-level calibration target is CLM-SP, spatial PFT mean of annual max LAI
+  - Deciduous emulators aren't as good, overall performance is very good
+  - Deciduous phenology parameters may be partially represented in PPE (e.g., crit_dayl)
+  - Hierarchy of sampling: 10M per PFT, univariate sampling - could we do this better?
+  - Plausibility criteria: universal sets with PFT set within observational tolerance of CLM-SP target, very narrow to start (+/- 1%), 15% of original sample is plausible, then passing sets for PFT (still hundreds), then randomly sample 25 for running CLM
+  - Within testing, can improve many PFT biases in LAI; broadleaf deciduous temperate tree is struggling due to emulator uncertainty
+  - Still neglecting interactions between PFT parameters
+  - GP emulator uncertainty seems robust
+  - Take-away: need to take plant trait relationships into account
+  - Guoqiang: they have used an optimization workflow that updates the emulator (iterative)
+  - Sanjiv: emulating with meteorological information, will work on this for next steps (see Baker et al. 2022)
+  - Charlie: to tackle within PFT relationships could use something in the cost function, or take into account trait relationships in the initial ensemble design (don't vary the parameter independently). We can try both.
+  - Ben: what's the lowest dimensionality to represent forcing data?
+  - Followup: set up a call to brainstorm trait relationships, see [spreadsheet](https://docs.google.com/spreadsheets/d/1ZIM5ZT6DLdWm9s2uLXqd9YUbYME4Qw6p65S92gG6r4o/edit?usp=drive_link)
 
 
 
