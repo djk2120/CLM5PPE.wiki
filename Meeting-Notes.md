@@ -4,7 +4,7 @@
 Announcements
 - Introduce NCAR visitor Hossein Kaviani (UVA)
 - The [ILMF](https://hydro-jules.org/international-land-modeling-forum-ilmf) is organizing a series of webinars including one on parameter estimation on October 10, 9-11am MT. Organized by Rosie, Daniel, and Nina Raoult. Linnia will be speaking about the CLM PPE work! Register [here](https://ukri.zoom.us/webinar/register/WN_tdSLH92UST29q4YTvLPq6w?utm_source=Hydro-JULES&utm_campaign=940d646787-EMAIL_CAMPAIGN_2023_08_21_10_50&utm_medium=email&utm_term=0_-940d646787-%5BLIST_EMAIL_ID%5D).
-- Next CLM PPE meeting will be at a different day/time: September 27th at 10am MT, Nina Raoult (Univ. Exeter) will be presenting.
+- Next CLM PPE meeting will be at a different day/time: Wednesday September 27th at 10am MT, Nina Raoult (Univ. Exeter) will be presenting.
  
 Agenda
 - Daniel: SSP extension runs
