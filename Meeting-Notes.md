@@ -12,6 +12,22 @@ Agenda
 
 Link to PFT parameter sheet: https://docs.google.com/spreadsheets/d/1ZIM5ZT6DLdWm9s2uLXqd9YUbYME4Qw6p65S92gG6r4o/edit?usp=drive_link 
 
+Notes
+- Will/Rosie: there is a FUN parameter name switch, we can test out how that impacts simulations with the sparse grid. It is baked into all the PPE simulations.
+- Daniel: OAAT manuscript updates
+  - CTSM/CLM naming convention for publications, a bit open ended at this point. How to track the literature?
+  - Data available on request
+  - Hosting the CLM PPE output on TSS campaign (~3 TB), plan to create a DOI/link e.g., through Climate Data Gateway; backup smaller dataset ready for OAAT publication and analysis.
+  - Comments welcome on the OAAT manuscript, email Daniel.
+- Daniel: SSP3-7 extensions update
+  - Runs to 2100 are complete
+  - Huge spread in land carbon sink
+  - Compare to CESM LE, TRENDY, ISIMIP, CMIP
+  - Rosie: Color-code the lines in the spread plot with dominant mode of variability in carbon loss?
+  - Will/Charlie: ILAMB scores to weight likelihood of various parameter sets
+  - Andy: Behavioral vs. non-behavioral outcomes, matching physically realistic metrics
+  - Sanjiv: What is the largest hammer in the system? Should we have a poll to guess? leafcn, slatop, jmax
+- Linnia: LAI calibration
 
 
 
