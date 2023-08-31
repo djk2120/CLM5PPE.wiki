@@ -27,7 +27,7 @@ Notes
   - Will/Charlie: ILAMB scores to weight likelihood of various parameter sets
   - Andy: Behavioral vs. non-behavioral outcomes, matching physically realistic metrics
   - Sanjiv: What is the largest hammer in the system? Should we have a poll to guess? Likely leafcn, slatop, jmax (continent on the LAI-selected parameters which is a subset of all CLM parameters)
-- Linnia: LAI calibration [slides]
+- Linnia: LAI calibration [slides](https://docs.google.com/presentation/d/15W6NKCIr41yko2Njg3dOzp45bo4pMOn3A4ZbvueqGOQ/edit?usp=sharing)
   - Lessons learned: compound cost functions are hard to emulate, design emulation for physical relationships, use ensemble of emulators
   - Calibrating PFT-specific parameters independently without running a huge number of simulations
   - Universal vs. PFT-varying parameters
