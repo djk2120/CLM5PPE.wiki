@@ -8,6 +8,10 @@ Agenda
 - Daniel: SSP extension runs
 - Linnia: Updates on LAI calibration
 
+Link to PFT parameter sheet: https://docs.google.com/spreadsheets/d/1ZIM5ZT6DLdWm9s2uLXqd9YUbYME4Qw6p65S92gG6r4o/edit?usp=drive_link 
+
+
+
 
 ## July 6, 2023
 Announcements
