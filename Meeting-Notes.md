@@ -7,7 +7,7 @@ Announcements
 - Next CLM PPE meeting will be at a different day/time: Wednesday September 27th at 10am MT, Nina Raoult (Univ. Exeter) will be presenting.
  
 Agenda
-- Daniel: SSP extension runs
+- Daniel: OAAT manuscript update and SSP extension runs
 - Linnia: Updates on LAI calibration
 
 Link to PFT parameter sheet: https://docs.google.com/spreadsheets/d/1ZIM5ZT6DLdWm9s2uLXqd9YUbYME4Qw6p65S92gG6r4o/edit?usp=drive_link 
