@@ -1,5 +1,17 @@
 # CLM5 PPE meeting notes
 
+## October 26, 2023
+Announcements
+
+Agenda
+- Hossein Kaviani (UVA) presents
+
+## September 27, 2023
+Announcements
+
+Agenda
+- Nina Raoult (Univ. Exeter) presents
+
 ## August 31, 2023
 Announcements
 - Introduce NCAR visitor Hossein Kaviani (UVA)
