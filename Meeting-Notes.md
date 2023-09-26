@@ -8,6 +8,7 @@ Agenda
 
 ## September 27, 2023
 Announcements
+- The Parameter Estimation Interest Group will be having its first meeting next week, Wednesday October 4 at 9am MT. You can join the [email list](https://groups.google.com/u/1/g/parameter_estimation) and [slack channel](http://parameteresti-iga9051.slack.com/) to stay up to date on group activities.
 
 Agenda
 - Nina Raoult (Univ. Exeter) presents
