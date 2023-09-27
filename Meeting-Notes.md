@@ -11,7 +11,35 @@ Announcements
 - The Parameter Estimation Interest Group will be having its first meeting next week, Wednesday October 4 at 9am MT. You can join the [email list](https://groups.google.com/u/1/g/parameter_estimation) and [slack channel](http://parameteresti-iga9051.slack.com/) to stay up to date on group activities.
 
 Agenda
-- Nina Raoult (Univ. Exeter) presents
+- Nina Raoult (Univ. Exeter) presents: "Parameter perturbation experiments in land surface modelling"
+
+Notes
+- Working with JULES and ORCHIDEE
+- Parameter sensitivity, history matching (mouse w/ cheese!), and emergent constraints
+- Parameter sensitivity: Morris and Sobol
+  - Morris to find most sensitive
+  - Sobol to capture interactions; needs many more simulations which can be computationally challenging
+  - sensitivity at different timesteps
+- Bayesian framework: optimized parameters
+- History matching: ruling out unlikely parameters using implausibility function
+  - Sampling for history matching framework? Latin hypercube for initial sampling and emulators (LHC for dense sampling too)
+  - Advantage to tune against multiple metrics (vs. traditional Bayesian)
+  - Can discover parameters with double minimums -- don't change cut off too soon (i.e., how to define implausibility)
+  - Comparing to gradient based descent: can get stuck (many local mins)
+  - Generate ensembles from posterior distributions to test the model
+- Parameter spread in future projections (e.g., Booth et al. 2012)
+  - Use emergent constraints to combine parameter constraint (via calibration) with future relationship
+
+Discussion
+- Emergent constraint method: using posterior distribution of one parameter (Topt), combine with linear regression from future projection experiments
+- Ecological plausibility of optimized parameters: constraining the prior distributions; parameters are making up for compensating errors, how many parameter do you want/need? 
+- Improving structural biases: when parameter optimization can't get close to obs, likely pointing to a structural process (e.g., missing process)
+- History matching vs. behavioral/non-behavioral terminology like GLUE (Beven) in hydrology
+- Standard "cutoff" for history matching is 3 based on standard deviations, can think about how to adjust this during process
+- Assessing emulator performance during waves
+- Emergent constraints: need to understand the physical mechanisms behind them, otherwise can be noise
+- Computational constraints of Sobol: approach it as a chain of methods with Morris first, limit the number of parameters; use ensembles, emulators with or without history matching; in reality really only using Sobol on site examples due to computational limitations
+- What are the limitations of gradient descent? Not really giving us uncertainty
 
 ## August 31, 2023
 Announcements
