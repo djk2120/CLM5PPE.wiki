@@ -2,7 +2,7 @@
 
 ## October 26, 2023
 Announcements
-- Thinking about the schedule for the next few PPE meetings with upcoming holidays, potentially combining conversations with CLM meetings for CESM3 development
+- Schedule for the next few PPE meetings with upcoming holidays
 
 Agenda
 - Hossein Kaviani (UVA) presents
