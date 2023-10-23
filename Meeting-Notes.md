@@ -5,7 +5,7 @@ Announcements
 - Schedule for the next few PPE meetings with upcoming holidays
 
 Agenda
-- Hossein Kaviani (UVA) presents
+- Hossein Kaviani (UVA) presents "Quantifying parameter uncertainty in environmental models"
 
 ## September 27, 2023
 Announcements
