@@ -2,7 +2,8 @@
 
 ## October 26, 2023
 Announcements
-- Schedule for the next few PPE meetings with upcoming holidays
+- Schedule for the next few PPE meetings with upcoming holidays/conferences
+- AGU sessions on PPEs! [GC12D - Oral](https://agu.confex.com/agu/fm23/meetingapp.cgi/Session/202455), GC12M - Poster
 
 Agenda
 - Hossein Kaviani (UVA) presents "Quantifying parameter uncertainty in environmental models"
