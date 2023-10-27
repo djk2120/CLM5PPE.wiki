@@ -7,6 +7,42 @@ Announcements
 
 Agenda
 - Hossein Kaviani (UVA) presents "Quantifying parameter uncertainty in environmental models"
+--PhD Student at UVA doing an internship with Katie Dagon
+
+Bayesian inference: incorporate prior information into our predictions
+- Can be used for estimating posterior and constraining range of parameter values
+MCMC: Markov chain Monte Carlo
+- Markov chain is an explorer, following a gradient
+- Needs a 'burn-in' period (adjustable parameter)
+- Many methods use multiple chains
+
+Developed new diagnostic assessment of MCMC algorithms
+- MCMC needs to be effective (converge to true posterior)
+- efficient (in time)
+- reliable (consistent across random seeds)
+- controllable (insensitive to hyper-parameters) 
+
+Goal: to come up with diagnostics that ensure an algorithm is insensitive to "unimportant" hyper parameters
+- Comparing three existing MCMC methods:
+-- DREAM, metropolis-hastings (MH) and Adaptive Metropolis (AM)
+- Test problems: 10D bimodal mixed gaussian distribution
+
+- Hyper parameters of interest: number of chains & number of function evaluations 
+- KL divergence tells us how close the estimated posterior is to our true posterior (true posterior is known)
+- Diagnostics developed can a priori tell a researcher what algorithms are appropriate for different problems (due to their insensitivity to choice of hyper parameters).
+
+Research question 2: Integrating multi-objective, Real-Time control into storm water management
+- implement BORG algorithm in SWM moswl (storm water management)
+- Objectives: minimizing floods (overflows) & minimizing sum of squared errors between simulated flows and pre-development flows
+- Many of the target objectives, in practice have conditional constraints, BORG can capture the objective goals with constraints.
+
+Internship at NCAR:
+- Coupling Bayesian inference with emulators of CLM
+- Tuning 32 CLM parameters 
+- Develop likelihood function to capture a probabilistic space between observations and model simulations
+- Using DREAM algorithm
+
+
 
 ## September 27, 2023
 Announcements
