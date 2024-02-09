@@ -1,5 +1,16 @@
 # CLM5 PPE meeting notes
 
+## February 15, 2024
+Announcements
+- We have a [google group / email list](https://groups.google.com/u/1/g/clm-ppe)! Feel free to add yourself and share with others.
+- CESM Land Model Working Group meeting is February 27-29, register [here](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry).
+- 
+
+Agenda
+- Khachik Sargsyan (DOE Sandia) and Daniel Ricciuto (DOE Oak Ridge) present on ELM/E3SM
+
+Notes
+
 ## October 26, 2023
 Announcements
 - Schedule for the next few PPE meetings with upcoming holidays/conferences
@@ -8,6 +19,8 @@ Announcements
 Agenda
 - Hossein Kaviani (UVA) presents "Quantifying parameter uncertainty in environmental models"
 --PhD Student at UVA doing an internship with Katie Dagon
+
+Notes
 
 Bayesian inference: incorporate prior information into our predictions
 - Can be used for estimating posterior and constraining range of parameter values
