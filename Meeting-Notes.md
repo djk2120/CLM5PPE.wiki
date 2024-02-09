@@ -7,7 +7,7 @@ Announcements
 - 
 
 Agenda
-- Khachik Sargsyan (DOE Sandia) and Daniel Ricciuto (DOE Oak Ridge) present on ELM/E3SM
+- Khachik Sargsyan (DOE Sandia) and Daniel Ricciuto (DOE Oak Ridge) present on "Reduced-Dimensional Neural Network Surrogate Construction and Calibration of the E3SM Land Model"
 
 Notes
 
