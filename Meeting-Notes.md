@@ -10,7 +10,7 @@ Announcements
 - Adrianna is working on FATES calibration cascade.
 
 Agenda
-- Khachik Sargsyan (DOE Sandia) and Daniel Ricciuto (DOE Oak Ridge) present on "Reduced-Dimensional Neural Network Surrogate Construction and Calibration of the E3SM Land Model"
+- Khachik Sargsyan (DOE Sandia) and Daniel Ricciuto (DOE Oak Ridge) present on "Reduced-Dimensional Neural Network Surrogate Construction and Calibration of the E3SM Land Model." Slides [here](https://www.ksargsyan.net/files/talks/Sargsyan_Ricciuto_PPE.pptx).
 
 Notes
 - Forward UQ: global sensitivity analysis & inverse UQ: model calibration
