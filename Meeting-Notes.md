@@ -6,6 +6,7 @@ Announcements
 - CESM Land Model Working Group meeting is February 27-29, register [here](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry).
 - Linnia is running a PPE tag on Derecho! Thanks to Erik, Keith, Sam L., Daniel for making this happen.
 - Thinking about LAI calibration at the PFT-biome level, working towards calibration for CLM6.
+- Adrianna is working on FATES calibration cascade.
 
 Agenda
 - Khachik Sargsyan (DOE Sandia) and Daniel Ricciuto (DOE Oak Ridge) present on "Reduced-Dimensional Neural Network Surrogate Construction and Calibration of the E3SM Land Model"
