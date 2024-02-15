@@ -12,6 +12,43 @@ Agenda
 - Khachik Sargsyan (DOE Sandia) and Daniel Ricciuto (DOE Oak Ridge) present on "Reduced-Dimensional Neural Network Surrogate Construction and Calibration of the E3SM Land Model"
 
 Notes
+- Forward UQ: global sensitivity analysis & inverse UQ: model calibration
+- Reduced dimensional surrogate construction
+- Using satellite phenology version of ELM, will work with BGC model next
+- 2 degree resolution, 275 members, 10 parameters
+- Karhunen-Loeve expansion: SVD type dimensionality reduction but centralized, continuous form
+  - linear encoder of the output
+  - solving for eigen-features
+  - uncertain parameters and "certain" conditions
+  - working with latent space
+  - they have tried autoencoders but not worth the effort, linear encoding is acceptable here
+- neural network based surrogate, they do compare with GP but prefer combining outputs
+- Evaluating at 96 FLUXNET sites, 180 months
+  - using different time averaging: monthly, monthly climo, seasonal climo, annual
+  - issues with memory and high dimensionality
+- Retaining 8 eigenvalues (FLUEXNET) and 11 (global) retaining most of the variance
+- Recommend residual NN (resnet)
+- fLNR most sensitive parameter, mbbopt second most (Ball-Berry stomatal conductance slope)
+- Reference data is FLUXCOM GPP
+- Posterior sampling via MCMC
+- Likelihood in reduced space: project observed data to KL eigenspace to calibrate
+- Also looked at local (site-specific) parameter posterior PDFs - how to interpret?
+  - Correlate PFT fractions with best fLNR values
+
+Questions
+- Linear approximation w/ PFT-output? Using aggregated output for now as a "compression".
+- Issues with GPP calibration making another variable worse? Could add latent heat flux to the methodology via vectorization
+- Informing structural issues? Embedded model error approach - augment Bayesian likelihood for model inadequacy. Internal approaches to add statistical representations - some preliminary work.
+- Performance at different sites? Surrogate performance does vary based on site, haven't looked at calibration yet
+- Losing information from PCA - is KL method different? PCA does not centralize the data. Formally this is not PCA, it is more like SVD. 
+- Choice of eigenvectors based on default? A different eigenbasis would impact this workflow
+- Model is forced with reanalysis but also looking at FLUXNET sites? FLUXCOM is the target.
+
+Additional Questions (didn't have time)
+- Comparing NN vs. GP - we have found separate emulators work well. Details on resnet?
+- Quantifying the NN error?
+- Sensitivity metric?
+- How is the model prior defined?
 
 ## October 26, 2023
 Announcements
