@@ -26,8 +26,8 @@ Notes
 - Evaluating at 96 FLUXNET sites, 180 months
   - using different time averaging: monthly, monthly climo, seasonal climo, annual
   - issues with memory and high dimensionality
-- Retaining 8 eigenvalues (FLUEXNET) and 11 (global) retaining most of the variance
-- Recommend residual NN (resnet)
+- Retaining 8 eigenvalues (FLUXNET sites) and 11 (global) retaining most of the variance
+- Recommend residual NN (ResNet)
 - fLNR most sensitive parameter, mbbopt second most (Ball-Berry stomatal conductance slope)
 - Reference data is FLUXCOM GPP
 - Posterior sampling via MCMC
@@ -37,16 +37,16 @@ Notes
 
 Questions
 - Linear approximation w/ PFT-output? Using aggregated output for now as a "compression".
-- Issues with GPP calibration making another variable worse? Could add latent heat flux to the methodology via vectorization
+- Issues with GPP calibration making another variable worse? Could add latent heat flux to the methodology via vectorization.
 - Informing structural issues? Embedded model error approach - augment Bayesian likelihood for model inadequacy. Internal approaches to add statistical representations - some preliminary work.
-- Performance at different sites? Surrogate performance does vary based on site, haven't looked at calibration yet
+- Performance at different sites? Surrogate performance does vary based on site, haven't looked at calibration yet.
 - Losing information from PCA - is KL method different? PCA does not centralize the data. Formally this is not PCA, it is more like SVD. 
-- Choice of eigenvectors based on default? A different eigenbasis would impact this workflow
+- Choice of eigenvectors based on default? A different eigenbasis would impact this workflow.
 - Model is forced with reanalysis but also looking at FLUXNET sites? FLUXCOM is the target.
 
-Additional Questions (didn't have time)
-- Comparing NN vs. GP - we have found separate emulators work well. Details on resnet?
-- Quantifying the NN error?
+Additional Questions (for next time)
+- Comparing NN vs. GP - with CLM we have found separate emulators work well. Details on ResNet?
+- Quantifying the NN emulator error?
 - Sensitivity metric?
 - How is the model prior defined?
 
