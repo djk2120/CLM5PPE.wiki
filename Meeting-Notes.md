@@ -45,11 +45,20 @@ Questions
 - Choice of eigenvectors based on default? A different eigenbasis would impact this workflow.
 - Model is forced with reanalysis but also looking at FLUXNET sites? FLUXCOM is the target.
 
-Additional Questions (for next time)
-- Comparing NN vs. GP - with CLM we have found separate emulators work well. Details on ResNet?
+Additional Questions (follow-up)
+- Comparing NN vs. GP - with CLM we have found separate emulators work well. 
+  - We have compared with PC (polynomial chaos - see some of the additional slides)
+  - GP like PC would have to be built separately for each latent feature. Putting all outputs together might be a bit awkward, particularly if each GP is tuned to its own best hyperparameter setting (and tuning I feel might be required for high-d input space, e.g. 10 parameters).
+  - advantage of GP or PC is that the have a natural way of quantifying the emulator error, which NN does not have readily.
+- Details on ResNet?
+  - We used standard Resnets with x_{i+1} = x_i+ F(x_i, w) being the equation from layer i to the layer (i+1). The additional 'shortcut' x_i makes difference! See e.g. https://www.ksargsyan.net/files/talks/2023_06_uncecomp.pdf
 - Quantifying the NN emulator error?
+  - not really, but there is a whole industry on quantifying NN emulator errors with many methods like Laplace approximation, MC-dropout, variational inference etc... None of them are ideal or easy to train/interpret though.
 - Sensitivity metric?
+  - Sobol sensitivity indices that capture variance fraction due to a given parameter.
 - How is the model prior defined?
+  - Nothing tricky so far, just uniform prior for each parameter in a range driven by literature/expert knowledge.
+- In all this, the elephant in the room is the model error - there is no ideal way to tackle it of course, but the embedded approach (https://www.dl.begellhouse.com/journals/52034eb04b657aea,5a3895a14afb242f,1d2810e66490c327.html) is what we have been trying with some success.
 
 ## October 26, 2023
 Announcements
