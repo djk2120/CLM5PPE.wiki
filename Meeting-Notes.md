@@ -4,6 +4,7 @@
 Announcements
 
 Agenda
+- Linnia presents updates on the CLM-PPE and discusses some of the implications of our experimental design.
 
 Notes
 
