@@ -1,12 +1,50 @@
 # CLM5 PPE meeting notes
 
-## March 14, 2024
+## March 14, 2024 [28 people on call]
 Announcements
+- [Parameter estimation interest group](https://groups.google.com/u/1/g/parameter_estimation) has a few talks coming up, we will share the details with this group
 
 Agenda
 - Linnia presents updates on the CLM-PPE and discusses some of the implications of our experimental design.
 
 Notes
+- Wave 1 of history matching: focused on PFT x biome spatial aggregation, vary PFT parameters independently
+  - Some PFTs are harder to emulate / have greater emulator uncertainty
+- Wave 0 (original LHC PPE) scaled PFT parameters uniformly
+  - Implausibility score rules out parts of the parameter space
+  - Ignoring structural uncertainty (for now)
+- Sample from plausible sets: how best to do this? 
+  - Goal is to reduce emulator uncertainty
+  - Use close to latin hypercube to select 100 members to re-run in CLM (Wave 1)
+- Wave 1 results
+  - Observational uncertainty varies across biomes
+  - Emulator uncertainty is dominating
+  - Wave 1 from CLM falls generally within uncertainty band (obs + emulator uncertainty)
+  - Vary PFT parameters independently works ok
+- Issues to address
+  - Uncertainty: observational, forcing, emulator
+  - Sparse grid: PFT interactions
+  - Metrics: trend, IAV, seasonality
+- Emulator uncertainty
+  - Adding 100 ensemble members is not reducing emulator uncertainty - why?
+  - Wave 1 allowed PFT parameters to vary independently, which matters when PFTs share gridcells
+  - Needleleaf dominated gridcell: adding wave0 and wave1 ensemble members decreases variance
+  - Needleleaf/broadleaf split gridcell: adding wave1 ensembles members does NOT decrease variance
+  - Test adding NL LAI as a predictor: adding wave1 ensemble members decreases variance (Ben: how sensitive is the performance to adding LAI from which wave?)
+  - Rosie: should we just focus on dominated gridcells? 
+- Rethinking sparse grid
+  - Option 1: Select gridcells with one PFT dominating (FATES approach)
+  - Option 2: Select new sparse grid with PFT as a factor
+    - Sparse grid redesign likely important to sampling enough PFT gridcells
+    - Adding targets that may not be aggregated by PFT (e.g., GPP) - do the data exist somewhere? Gordon: GPP product has an underlying landcover classification, could calculate FLUXCOM GPP using CLM land surface dataset. Ben: useful variance information
+- Andy: Try parameter selection sequentially based on PFTs in the gridcell? Conditional optimization in a sequence. Hydrology analogy would be calibrating snow first, fixing it, then calibrating soil parameters. (Adrianna is taking this approach. Learn more in dominant gridcells and then introduce a new grid partway through.) Linnia: Small parts of grass everywhere is challenging, keep it fixed?
+- Adrianna: biome land area vs. "dominance threshold" for diagnosing spatial importance of a particular PFT. Each PFT would get its own set of gridcells (think about how many), consider observational uncertainty. [Great future discussion topic for this group!]
+- Ben: spatial element to the calibration cascade, bringing in information in the data as well
+- Aleya: what is a PFT interaction? All below ground interactions via moisture/nutrients because all PFTs in a gridcell share the same soil column
+- Linnia: started looking at trend in LAI, Daniel has shown that LAI trend is an important constraint
+- Andy: resampling from emulator results, different approaches to interpreting implausibility score
+  - Early waves may not want to focus the resampling too narrow (to reduce emulator uncertainty), but later waves could consider this. Also consider how observational uncertainty maps onto interpreting implausibility. Draw on hydrology community experience.
+- How do wave0 training members impact emulators? Add more to wave1? Throw out the worst of wave0?
 
 ## February 15, 2024
 Announcements
