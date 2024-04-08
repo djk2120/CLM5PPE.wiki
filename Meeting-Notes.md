@@ -1,5 +1,17 @@
 # CLM5 PPE meeting notes
 
+## April 11, 2024
+
+Announcements
+- [Parameter estimation interest group](https://groups.google.com/u/1/g/parameter_estimation) talks in May:
+  - May 1st, 9am MT 2024: [Oliver Dunbar](https://odunbar.wordpress.com/), Environmental Science and Engineering, California Institute of Technology
+  - May 8th, 9am MT 2024: Anthony Bloom, JPL, California Institute of Technology. CARDAMOM: https://datashare.ed.ac.uk/handle/10283/864
+
+Agenda
+- Discussion of sparse/PFT grids
+
+Notes
+
 ## March 14, 2024 
 [28 people on call]
 
