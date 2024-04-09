@@ -8,7 +8,7 @@ Announcements
   - May 8th, 9am MT 2024: Anthony Bloom, JPL, California Institute of Technology. CARDAMOM: https://datashare.ed.ac.uk/handle/10283/864
 
 Agenda
-- Discussion of sparse/PFT grids
+- Discussion of sparse/PFT grids and PFT interactions
   - Sparse grid evaluation plots from ILAMB: https://www.ilamb.org/PPE/CLM/2021-02/
 
 Notes
