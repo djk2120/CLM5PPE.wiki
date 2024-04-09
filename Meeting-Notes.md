@@ -9,6 +9,7 @@ Announcements
 
 Agenda
 - Discussion of sparse/PFT grids
+  - Sparse grid evaluation plots from ILAMB: https://www.ilamb.org/PPE/CLM/2021-02/
 
 Notes
 
