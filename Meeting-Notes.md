@@ -1,6 +1,7 @@
 # CLM5 PPE meeting notes
 
 ## April 11, 2024
+[4 people in room, 16 on call]
 
 Announcements
 - [Parameter estimation interest group](https://groups.google.com/u/1/g/parameter_estimation) talks in May:
@@ -12,6 +13,42 @@ Agenda
   - Sparse grid evaluation plots from ILAMB: https://www.ilamb.org/PPE/CLM/2021-02/
 
 Notes
+- Motivation: is the sparse grid still serving us?
+- Also motivated by Adrianna's FATES work
+- Large computational savings from sparse grid (14x faster than 2 degree)
+- Why 400? Based on variable representativeness (relative to full grid) and what we could afford
+  - Use ILAMB plots to look at bias and tradeoffs with # gridcells
+- Limitations
+  - Can be lacking PFT sampling
+  - Using default simulation for clustering
+  - Older code base (Note: updated initial condition files could be useful here: https://github.com/NCAR/LMWG_dev/issues/57)
+- Current sparsegrid is fine for gridcell output, but now we are interested in PFT-level output
+  - Can we construct a similarity matrix at the patch level? Each PFT has its own similarity matrix?
+  - Would potentially increase # gridcells to run at each simulation
+- Consider validation data as well, consider matching with obs
+  - Building an emulator could use idealized setup, then switch to more realistic setup for validation
+- Alternatives
+  1) Use current sparse grid
+  2) Re-run clustering for PFT information
+  3) Select gridcells for dominant PFTs
+  4) Start with dominant and add co-dominant cells
+  5) Full grid
+  6) Idealized surface datasets
+- Where do we put our uncertainty?
+  - Error in sparse grid propagates to calibration
+  - Error in PFT representation 
+- PFT interactions within gridcells for cluster analysis with PFT information - how do we account for this?
+  - Relationship between PFTs within a column
+  - Subset by common combinations of PFTs? Use those to seed the clustering
+  - Linnia: 1 PFT tends to co-exist with 1 or 2 other PFTs at most, so it seems like this is reasonable
+  - Daniel: run clustering on h1 data (patches), then you are selecting patches to run vs. selecting gridcells
+- Adrianna: proportional area vs. dominance thresholds plots
+  - How can we pick different grids that map up to different PFTs?
+  - Defining dominance ecologically
+  - Defining co-dominance, secondary grids after running some initial simulations
+- PFT interactions - might need additional simulations to diagnose these
+- Iterative process of running clustering algorithm
+
 
 ## March 14, 2024 
 [28 people on call]
