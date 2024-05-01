@@ -1,5 +1,18 @@
 # CLM5 PPE meeting notes
 
+## May 9, 2024
+[x people in room, x on call]
+
+Announcements
+- [Parameter estimation interest group](https://groups.google.com/u/1/g/parameter_estimation), discussion on the future of the group in June?
+- [CESM Workshop](https://www.cesm.ucar.edu/events/workshops/cesm) June 10-13, including Land Model Working Group and Machine Learning Cross-Working Group sessions.
+
+Agenda
+- Kachinga Silwimba (PhD student at Boise State Univ., ASP GVP visitor through end of May) presents his work
+
+Notes
+
+
 ## April 11, 2024
 [4 people in room, 16 on call]
 
