@@ -8,7 +8,7 @@ Announcements
 - [CESM Workshop](https://www.cesm.ucar.edu/events/workshops/cesm) June 10-13, including Land Model Working Group and Machine Learning Cross-Working Group sessions.
 
 Agenda
-- Kachinga Silwimba (PhD student at Boise State Univ., ASP GVP visitor through end of May) presents his work
+- Kachinga Silwimba (PhD student at Boise State Univ., ASP GVP visitor through end of May) presents his work on "History Matching with Gaussian Processes and Evidential Deep Neural Networks to Improve Total Water Storage Simulations in the Community Land Model"
 
 Notes
 
