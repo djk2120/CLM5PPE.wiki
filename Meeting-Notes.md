@@ -4,8 +4,8 @@
 [x people in room, x on call]
 
 Announcements
-- [Parameter estimation interest group](https://groups.google.com/u/1/g/parameter_estimation) is ongoing, check the [slack](http://parameteresti-iga9051.slack.com/) for future discussion.
-- [CESM Workshop](https://www.cesm.ucar.edu/events/workshops/cesm) is June 10-13, including Land Model Working Group and Machine Learning Cross-Working Group sessions. Register for in person participation by May 31 and online participation through the meeting.
+- [Parameter estimation interest group](https://groups.google.com/u/1/g/parameter_estimation): check the [slack](http://parameteresti-iga9051.slack.com/) for future discussion.
+- [CESM Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): June 10-13, including Land Model Working Group and Machine Learning Cross-Working Group sessions. Register for in person participation by May 31 and online participation through the meeting.
 
 Agenda
 - Kachinga Silwimba (PhD student at Boise State Univ., ASP GVP visitor through end of May) presents his work on "History Matching with Gaussian Processes and Evidential Deep Neural Networks to Improve Total Water Storage Simulations in the Community Land Model"
