@@ -1,6 +1,6 @@
 # CLM5 PPE meeting notes
 
-## May 9, 2024 -- will reschedule
+## May 16, 2024 [CLM Meeting]
 
 Announcements
 - [Parameter estimation interest group](https://groups.google.com/u/1/g/parameter_estimation): check the [slack](http://parameteresti-iga9051.slack.com/) for discussion on the future of the group.
