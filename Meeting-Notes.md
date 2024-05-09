@@ -1,6 +1,7 @@
 # CLM5 PPE meeting notes
 
-## May 16, 2024 [CLM Meeting]
+## May 16, 2024 
+Joint with [CLM Meeting](https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2024-Science)
 
 Announcements
 - [Parameter estimation interest group](https://groups.google.com/u/1/g/parameter_estimation): check the [slack](http://parameteresti-iga9051.slack.com/) for discussion on the future of the group.
