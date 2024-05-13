@@ -6,6 +6,7 @@ Joint with [CLM Meeting](https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2024-
 Announcements
 - [Parameter estimation interest group](https://groups.google.com/u/1/g/parameter_estimation): check the [slack](http://parameteresti-iga9051.slack.com/) for discussion on the future of the group.
 - [CESM Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): June 10-13, including Land Model Working Group and Machine Learning Cross-Working Group sessions. Register for in person participation by May 31 and online participation through the meeting.
+- Workshop on [Model Uncertainty for Weather and Climate Prediction](https://oxfordmodeluncertainty.web.ox.ac.uk/home), University of Oxford, 23-26 September 2024. Register your interest and submit abstracts by June 23.
 
 Agenda
 - Kachinga Silwimba (PhD student at Boise State Univ., ASP GVP visitor through end of May) presents his work on "History Matching with Gaussian Processes and Evidential Deep Neural Networks to Improve Total Water Storage Simulations in the Community Land Model"
