@@ -2,6 +2,7 @@
 
 ## May 16, 2024 
 Joint with [CLM Meeting](https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2024-Science)
+[10 people in room, 19 on call]
 
 Announcements
 - [Parameter estimation interest group](https://groups.google.com/u/1/g/parameter_estimation): check the [slack](http://parameteresti-iga9051.slack.com/) for discussion on the future of the group.
@@ -12,6 +13,76 @@ Agenda
 - Kachinga Silwimba (PhD student at Boise State Univ., ASP GVP visitor through end of May) presents his work on "History Matching with Gaussian Processes and Evidential Deep Neural Networks to Improve Total Water Storage Simulations in the Community Land Model"
 
 Notes
+
+CLM-PPE analysis for hydrological applications
+- Tuning CLM Total Water Storage (TWS) to GRACE satellite anomalies 
+
+First objectives:
+- Develop methodology for emulating timeseries and seasonality
+- Test and compare multiple ML methods for emulating CLM 
+- Perform sensitivity tests (Fourier amplitude & Sobol sensitivity tests)
+  - Using the emulator to perform the sensitivity tests. 
+
+Longer term objective:
+Once an emulator is built and evaluated, the next step will be to perform history matching (in progress)
+- GRACE TWS will be used as observational target data set. 
+
+Step 1: Augment the dataset to emulate timeseries (specifically seasonality) of TWS
+- PPE dataset was augmented to incorporate time 
+- Training data:
+  - X: input array (500 parameters * 100 years * 12 month = 600,000 )
+    - include month and year as predictors
+    - use cyclic encoding of month (to ensure December and January are "close together" rather than 12 and 1) 
+  - y: monthly TWS (1901-2000)
+- Validation data: (2001-2014 montly TWS)
+
+Step 2: Compare three different tools for emulation, Gaussian process, Depp Neural Network, and Evidential Neural Network
+
+- Gaussian Processes:
+  -Gaussian process emulators do not scale well with larger datasets (impossible to train on 600k training data) 
+  -Trained GP to emulate the annual mean TWS. 
+  -Fourier Amplitude Sensitivity test (performed with GP) showed the most influential parameters were related to ET and soil moisture (fff, d_max) as expected. 
+
+
+DNN 
+- Performs well and shows high skill for predicting seasonality (2001-2014)
+- Performed Fourier amplitude sensitivity test with DNN (same parameters are important as with GP)
+
+Evidential DNN : "best of both GP and DNN" scales well with large training dataset and provides an estimate of uncertainty in predictions. 
+- validation looks good 
+- partitions aleatoric and epistemic uncertainty 
+- Epistemic is larger (as expected) 
+- Sensitivity tests with EDNN show similar results to DNN and GP 
+
+Summary:
+Sobol and FAST sensitivity analysis show similar results (regardless of emulator used)
+- indicates robustness of sensitivity tests
+
+Emulation of timeseries (seasonality) is working well with DNN and Evidential DNN
+
+Evidential Deep Neural Network is a promising tool for PPE emulation
+- scales well with large datasets
+- provides uncertainty estimates in predictions (critical for history matching)
+- partitions uncertainty into aleatoric and epistemic 
+
+
+Next steps:
+- Emulate the CLM-PPE TWS anomalies and evaluate them with GRACE
+- Incorporate space (in addition to time) to emulation. 
+- Perform history matching. 
+
+Discussion: 
+- Can you apply the SOBOL test to EDNN uncertainty? 
+  - maybe, something to try
+- Why doesn't GP work for emulating timeseries? 
+  - dataset is too large (compute scales cubically with the input data size) 
+- Compare the uncertainty estimates from GP to EDNN 
+  - GP uncertainty is sensitive to choice of kernel but a comparison would be useful. 
+- Evidential DNN captures expected epistemic uncertainty relative to magnitude of aleatoric 
+  - Epistemic is a combination of uncertainty in hyperparameter tuning and sparse PPE sample
+  - Epistemic could be reduced by adding more PPE ensemble members 
+- Quantile transform may be useful when incorporating space. 
+
 
 
 ## April 11, 2024
