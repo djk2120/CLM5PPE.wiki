@@ -1,5 +1,14 @@
 # CLM5 PPE meeting notes
 
+## August 8, 2024 
+Linnia & Daniel
+
+Discussion of experimental design for tuning CLM6
+
+Objective 1: Tuning LAI in CLM6 for CESM3 
+Objective 2: Carbon cycle uncertainty
+ 
+
 ## May 16, 2024 
 Joint with [CLM Meeting](https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2024-Science)
 [10 people in room, 19 on call]
