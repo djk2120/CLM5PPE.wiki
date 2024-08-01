@@ -5,7 +5,8 @@ Linnia & Daniel
 
 Discussion of experimental design for tuning CLM6
 
-Objective 1: Tuning LAI in CLM6 for CESM3 
+Objective 1: Tuning LAI in CLM6 for CESM3
+
 Objective 2: Carbon cycle uncertainty
  
 
