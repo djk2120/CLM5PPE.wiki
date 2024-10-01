@@ -1,5 +1,13 @@
 # CLM5 PPE meeting notes
 
+## October 3, 2024 
+
+Agenda:
+- Linnia will present the latest on the upcoming CLM6 tuning experiments
+- Parameter selection
+- Retraining the sparsegrid
+- Timeline and CLM6 status updates
+
 ## August 8, 2024 
 Linnia & Daniel
 
