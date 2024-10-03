@@ -4,9 +4,12 @@
 
 Agenda:
 - Linnia will present the latest on the upcoming CLM6 tuning experiments
+- Timeline and CLM6 status updates
 - Parameter selection
 - Retraining the sparsegrid
-- Timeline and CLM6 status updates
+
+CLM6-PPE parameter list: https://docs.google.com/spreadsheets/d/1rQaA6htpvIYh3wbfiGLh1QEiKr3JAimP6y9m_F91Tu4/edit?usp=sharing 
+
 
 ## August 8, 2024 
 Linnia & Daniel
