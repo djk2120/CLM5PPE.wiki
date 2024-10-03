@@ -10,6 +10,29 @@ Agenda:
 
 CLM6-PPE parameter list: https://docs.google.com/spreadsheets/d/1R0AybNR0YAmMDjRqp9oyUffDhKeAWv1QF4yWTHqiXXM/edit?usp=sharing 
 
+Notes:
+
+- Timeline and updates
+  - On track getting CLM6 PPE running, working with SEs
+  - Adrianna is helping with mesh files and datm subsetting, performance is much slower using full grid datm (vs. sparse grid)
+  - Thanks to Sean, now have a script that subsets datm file for GSWP3, working on CRU data now
+  - Ideally develop a tool that inputs the sparse gridcells you want and outputs the mesh file, since you would need to repeat this step every time you want to use a different sparse grid
+  - Using list of constraints from previous meeting, with OAAT to identify parameters
+  - Planning on a new mini-OAAT with CLM6, working towards a new LHC (~1500 members) with CLM6 and a new parameter list using several rounds of history matching for calibration
+
+- Parameter selection: 
+  - Thinking beyond LAI; goals include tuning and UQ
+  - Easier to start with a larger set of parameters than it is to add later
+  - Running with crop model off, Sam will help with crop model tuning separately
+  - tpu25ratio: the fact that it has an effect (irrespective of range) is interesting (Rosie), some evidence for taking TPU out of land models (Charlie), only has a parameter effect at elevated CO2 (Daniel), can also ask Danica
+  - Acclimation: might not want to treat all params as independent, can we span the overall range and sensitivity of acclimation by designing a specific sampling routine; but there is a question on why we pre-select these relationships - is it actually needed (Ben), Rosie has a spreadsheet that might allow us to play with these params independently, is it safer to treat them independently first vs. trying to understand those relationships later - with some computational tradeoffs (Daniel), benefit to reducing the dimensionality (Linnia)
+  - Phenology: need metrics to assess importance of these params, other params we didn't include in CLM5 OAAT?; soilpsi is not linear so be mindful of +/- percentages (Peter), be mindful of sparse grid limitations for these params (Will/Rosie), could try slope of LAI (Adrianna); maybe do a mini OAAT to determine whether phenology should be included in CLM6 calibration
+  - FUN parameters are already perturbed together as KCN and could use that as a code example for combining acclimation parameters, be mindful of FUN bug in CLM5.1 - will include KCN in mini OAAT for that reason
+  - Hydrology: multiple ways to perturb pedotransfer function parameters, makes sense to perturb them independently; what are the tuning goals for these parameters (Daniel), relates to parameter range definition and spatial dependence of parameter values (Guoqiang), may want to explore how to sample the parameter distributions (Daniel)
+  - `maximum_leaf_wetted_fraction` was found to be important in land-atmosphere interactions (Meg), it is the maximum value fwet can take (Sean)
+  - Snow: `n_melt_coef` is useful and range could be expanded (Guoqiang), SNICAR stuff was useful for Arctic simulations (Will), `zsno` probably only useful for coupled simulations and was in Claire's ensemble
+  - Decomposition: likely some groupings here like respiration fraction litter to SOM and SOM to SOM params and check on ranges (Will), check `q10_mr` variable name in code (Charlie), watch for making fractions too low (Charlie), check on new CLM6 coarse woody debris parameter `rf_cwd` (Will), `minpsi_hr` and `maxpsi_hr` could be influential (Charlie), think about running bundled params separately for OAAT, consider independence of respiration fraction params (Katie R.)
+
 
 ## August 8, 2024 
 Linnia & Daniel
