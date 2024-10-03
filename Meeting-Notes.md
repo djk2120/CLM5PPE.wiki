@@ -8,7 +8,7 @@ Agenda:
 - Parameter selection
 - Retraining the sparsegrid
 
-CLM6-PPE parameter list: https://docs.google.com/spreadsheets/d/1rQaA6htpvIYh3wbfiGLh1QEiKr3JAimP6y9m_F91Tu4/edit?usp=sharing 
+CLM6-PPE parameter list: https://docs.google.com/spreadsheets/d/1R0AybNR0YAmMDjRqp9oyUffDhKeAWv1QF4yWTHqiXXM/edit?usp=sharing 
 
 
 ## August 8, 2024 
