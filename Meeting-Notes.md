@@ -1,3 +1,6 @@
+# UPDATE 10/24/24: PPE meeting notes are now [here](https://github.com/NCAR/ctsm6_ppe/wiki/2024-CTSM-PPE-Meeting-Notes)
+Older notes are still preserved below
+
 # CLM5 PPE meeting notes
 
 ## October 3, 2024 
